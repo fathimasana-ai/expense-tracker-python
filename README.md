@@ -25,3 +25,6 @@ A simple command-line Expense Tracker built using Python.
 
 ```bash
 python expense_tracker.py
+
+##Author
+fathima sana
